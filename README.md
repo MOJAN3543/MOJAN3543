@@ -1,7 +1,7 @@
 
 ## 👋 About Me
 
-안녕하세요. Software Developer 심준성입니다.
+안녕하세요. Software Developer 심준성입니다. 사용자 가치를 고민하고 기술로 문제를 해결합니다.
 
 ## 🎓 Education
 
